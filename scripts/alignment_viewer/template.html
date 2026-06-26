@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MIDI Alignment Viewer</title>
+  <style>
+    :root {
+      --bg: #1a1d23;
+      --panel: #242830;
+      --border: #3a404c;
+      --text: #e8eaed;
+      --muted: #9aa0a6;
+      --score: #4a9eff;
+      --perf: #ff9f4a;
+      --score-dim: #2a5a8a;
+      --perf-dim: #8a5a2a;
+      --note: #5c6370;
+      --note-border: #7a8290;
+      --row-hover: #2e3440;
+      --row-active: #3d4f6a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    header {
+      padding: 10px 16px;
+      background: var(--panel);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      flex-shrink: 0;
+    }
+    header h1 {
+      font-size: 15px;
+      font-weight: 600;
+      margin: 0 12px 0 0;
+    }
+    .meta { font-size: 12px; color: var(--muted); }
+    .meta strong { color: var(--text); }
+    .controls { display: flex; gap: 8px; align-items: center; margin-left: auto; }
+    button, input[type="search"] {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 6px;
+      padding: 6px 10px;
+      font-size: 12px;
+    }
+    button { cursor: pointer; }
+    button:hover { border-color: var(--score); }
+    input[type="search"] { width: 200px; }
+    main {
+      flex: 1;
+      display: flex;
+      min-height: 0;
+    }
+    .rolls {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      border-right: 1px solid var(--border);
+    }
+    .roll-panel {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .roll-panel:last-child { border-bottom: none; }
+    .roll-header {
+      padding: 6px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      background: var(--panel);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .roll-header .tag {
+      font-size: 10px;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-weight: 500;
+    }
+    .tag-score { background: var(--score-dim); color: var(--score); }
+    .tag-perf { background: var(--perf-dim); color: var(--perf); }
+    .canvas-wrap {
+      flex: 1;
+      position: relative;
+      overflow: hidden;
+      cursor: crosshair;
+    }
+    canvas { display: block; width: 100%; height: 100%; }
+    .sidebar {
+      width: 420px;
+      flex-shrink: 0;
+      display: flex;
+      flex-direction: column;
+      background: var(--panel);
+      min-height: 0;
+    }
+    .sidebar-header {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      font-size: 12px;
+    }
+    .sidebar-header .stats { color: var(--muted); margin-top: 4px; }
+    .mapping-list {
+      flex: 1;
+      overflow-y: auto;
+      font-size: 11px;
+      font-variant-numeric: tabular-nums;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    th {
+      position: sticky;
+      top: 0;
+      background: #2a2f38;
+      text-align: left;
+      padding: 6px 8px;
+      border-bottom: 1px solid var(--border);
+      color: var(--muted);
+      font-weight: 500;
+      z-index: 1;
+    }
+    td {
+      padding: 5px 8px;
+      border-bottom: 1px solid #2e323a;
+      cursor: pointer;
+    }
+    tr:hover td { background: var(--row-hover); }
+    tr.active td { background: var(--row-active); }
+    tr.active td:first-child { box-shadow: inset 3px 0 0 var(--score); }
+    .idx { color: var(--muted); }
+    .pitch { font-weight: 600; }
+    .err-good { color: #6bcb77; }
+    .err-warn { color: #ffd166; }
+    .err-bad { color: #ef476f; }
+    .hint {
+      padding: 8px 12px;
+      font-size: 11px;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      line-height: 1.4;
+    }
+    #load-panel {
+      padding: 40px;
+      text-align: center;
+      color: var(--muted);
+    }
+    #load-panel label {
+      display: inline-block;
+      margin: 8px;
+      padding: 12px 20px;
+      border: 1px dashed var(--border);
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    #load-panel input { display: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>MIDI Alignment Viewer</h1>
+    <div class="meta" id="meta-labels"></div>
+    <div class="controls">
+      <input type="search" id="search" placeholder="Filter by index or pitch…" />
+      <button id="btn-reset-view" type="button">Reset view</button>
+      <button id="btn-prev" type="button">◀ Prev</button>
+      <button id="btn-next" type="button">Next ▶</button>
+    </div>
+  </header>
+  <main id="main">
+    <div id="load-panel" hidden>
+      <p>Load an alignment bundle JSON (from <code>generate_alignment_viewer.py</code>)</p>
+      <label>Choose bundle JSON<input type="file" id="bundle-file" accept=".json" /></label>
+    </div>
+    <div class="rolls" id="rolls" hidden>
+      <div class="roll-panel">
+        <div class="roll-header">
+          <span id="score-title">Score</span>
+          <span class="tag tag-score">click a note</span>
+        </div>
+        <div class="canvas-wrap" id="score-wrap">
+          <canvas id="score-canvas"></canvas>
+        </div>
+      </div>
+      <div class="roll-panel">
+        <div class="roll-header">
+          <span id="perf-title">Performance</span>
+          <span class="tag tag-perf">click a note</span>
+        </div>
+        <div class="canvas-wrap" id="perf-wrap">
+          <canvas id="perf-canvas"></canvas>
+        </div>
+      </div>
+    </div>
+    <aside class="sidebar" id="sidebar" hidden>
+      <div class="sidebar-header">
+        <div><strong>Note mapping</strong> (score index → perf index)</div>
+        <div class="stats" id="mapping-stats"></div>
+      </div>
+      <div class="mapping-list">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Score</th>
+              <th>Pitch</th>
+              <th>→</th>
+              <th>Perf</th>
+              <th>Pitch</th>
+              <th>Δt ms</th>
+            </tr>
+          </thead>
+          <tbody id="mapping-body"></tbody>
+        </table>
+      </div>
+      <div class="hint">
+        Click a mapping row or a note in either piano roll to highlight the matched pair.
+        Scroll/zoom: mouse wheel zooms time axis; drag to pan. Arrow keys step through mappings.
+      </div>
+    </aside>
+  </main>
+
+  <script>
+    const PITCH_NAMES = ["C","C#","D","D#","E","F","F#","G","G#","A","A#","B"];
+    function pitchName(p) {
+      return PITCH_NAMES[p % 12] + (Math.floor(p / 12) - 1);
+    }
+
+    let data = null;
+    let selectedScoreIdx = null;
+    let selectedPerfIdx = null;
+    let filteredRows = [];
+    let activeRowIndex = -1;
+
+    const view = {
+      timeStart: 0,
+      timeEnd: 10,
+      pitchMin: 36,
+      pitchMax: 96,
+      paddingLeft: 48,
+      paddingTop: 8,
+      paddingBottom: 20,
+    };
+
+    const scoreCanvas = document.getElementById("score-canvas");
+    const perfCanvas = document.getElementById("perf-canvas");
+    const scoreWrap = document.getElementById("score-wrap");
+    const perfWrap = document.getElementById("perf-wrap");
+
+    function noteToRow(n, i) {
+      return { index: i, pitch: n.pitch, onset: n.onset, offset: n.offset, velocity: n.velocity };
+    }
+
+    function initFromBundle(bundle) {
+      data = bundle;
+      const scoreNotes = data.score.map(noteToRow);
+      const perfNotes = data.perf.map(noteToRow);
+      data.scoreNotes = scoreNotes;
+      data.perfNotes = perfNotes;
+      data.mapping = Object.fromEntries(
+        Object.entries(data.mapping).map(([k, v]) => [Number(k), Number(v)])
+      );
+      data.perfToScore = {};
+      for (const [si, pi] of Object.entries(data.mapping)) {
+        data.perfToScore[Number(pi)] = Number(si);
+      }
+
+      const allTimes = [...scoreNotes, ...perfNotes].flatMap(n => [n.onset, n.offset]);
+      const allPitches = [...scoreNotes, ...perfNotes].map(n => n.pitch);
+      view.timeStart = 0;
+      view.timeEnd = Math.max(...allTimes, 1) * 1.02;
+      view.pitchMin = Math.min(...allPitches) - 2;
+      view.pitchMax = Math.max(...allPitches) + 2;
+
+      document.getElementById("meta-labels").innerHTML =
+        `<strong>Score:</strong> ${data.meta.score_label || "score"} &nbsp;|&nbsp; ` +
+        `<strong>Perf:</strong> ${data.meta.perf_label || "perf"}`;
+      document.getElementById("score-title").textContent = data.meta.score_label || "Score";
+      document.getElementById("perf-title").textContent = data.meta.perf_label || "Performance";
+
+      buildMappingTable();
+      document.getElementById("load-panel").hidden = true;
+      document.getElementById("rolls").hidden = false;
+      document.getElementById("sidebar").hidden = false;
+      resizeCanvases();
+      drawAll();
+    }
+
+    function timingErrMs(si, pi) {
+      const sn = data.scoreNotes[si];
+      const pn = data.perfNotes[pi];
+      if (data.warped_onsets && data.warped_onsets[si] != null) {
+        return Math.abs(pn.onset - data.warped_onsets[si]) * 1000;
+      }
+      return Math.abs(pn.onset - sn.onset) * 1000;
+    }
+
+    function buildMappingTable() {
+      const tbody = document.getElementById("mapping-body");
+      tbody.innerHTML = "";
+      const rows = Object.entries(data.mapping)
+        .map(([si, pi]) => ({ si: Number(si), pi: Number(pi) }))
+        .sort((a, b) => a.si - b.si);
+
+      filteredRows = rows;
+      const nScore = data.scoreNotes.length;
+      const nPerf = data.perfNotes.length;
+      document.getElementById("mapping-stats").textContent =
+        `${rows.length} pairs · score ${rows.length}/${nScore} matched · ` +
+        `${new Set(rows.map(r => r.pi)).size}/${nPerf} perf notes used`;
+
+      for (const { si, pi } of rows) {
+        const tr = document.createElement("tr");
+        tr.dataset.si = si;
+        tr.dataset.pi = pi;
+        const sn = data.scoreNotes[si];
+        const pn = data.perfNotes[pi];
+        const err = timingErrMs(si, pi);
+        const errClass = err < 50 ? "err-good" : err < 200 ? "err-warn" : "err-bad";
+        tr.innerHTML =
+          `<td class="idx">${si}</td>` +
+          `<td>${sn.onset.toFixed(3)}s</td>` +
+          `<td class="pitch">${pitchName(sn.pitch)} (${sn.pitch})</td>` +
+          `<td>→</td>` +
+          `<td class="idx">${pi}</td>` +
+          `<td>${pn.onset.toFixed(3)}s</td>` +
+          `<td class="pitch">${pitchName(pn.pitch)} (${pn.pitch})</td>` +
+          `<td class="${errClass}">${err.toFixed(1)}</td>`;
+        tr.addEventListener("click", () => selectPair(si, pi, tr));
+        tbody.appendChild(tr);
+      }
+    }
+
+    function selectPair(si, pi, rowEl) {
+      selectedScoreIdx = si;
+      selectedPerfIdx = pi;
+      document.querySelectorAll("#mapping-body tr").forEach(tr => tr.classList.remove("active"));
+      if (rowEl) {
+        rowEl.classList.add("active");
+        rowEl.scrollIntoView({ block: "nearest" });
+        activeRowIndex = filteredRows.findIndex(r => r.si === si && r.pi === pi);
+      } else {
+        const tr = document.querySelector(`#mapping-body tr[data-si="${si}"][data-pi="${pi}"]`);
+        if (tr) {
+          tr.classList.add("active");
+          tr.scrollIntoView({ block: "nearest" });
+        }
+        activeRowIndex = filteredRows.findIndex(r => r.si === si && r.pi === pi);
+      }
+      drawAll();
+    }
+
+    function resizeCanvases() {
+      for (const [wrap, canvas] of [[scoreWrap, scoreCanvas], [perfWrap, perfCanvas]]) {
+        const rect = wrap.getBoundingClientRect();
+        const dpr = window.devicePixelRatio || 1;
+        canvas.width = Math.floor(rect.width * dpr);
+        canvas.height = Math.floor(rect.height * dpr);
+        canvas.style.width = rect.width + "px";
+        canvas.style.height = rect.height + "px";
+      }
+    }
+
+    function timeToX(t, width) {
+      const inner = width - view.paddingLeft;
+      const frac = (t - view.timeStart) / (view.timeEnd - view.timeStart);
+      return view.paddingLeft + frac * inner;
+    }
+
+    function pitchToY(p, height) {
+      const inner = height - view.paddingTop - view.paddingBottom;
+      const frac = 1 - (p - view.pitchMin) / (view.pitchMax - view.pitchMin);
+      return view.paddingTop + frac * inner;
+    }
+
+    function yToPitch(y, height) {
+      const inner = height - view.paddingTop - view.paddingBottom;
+      const frac = 1 - (y - view.paddingTop) / inner;
+      return view.pitchMin + frac * (view.pitchMax - view.pitchMin);
+    }
+
+    function xToTime(x, width) {
+      const inner = width - view.paddingLeft;
+      const frac = (x - view.paddingLeft) / inner;
+      return view.timeStart + frac * (view.timeEnd - view.timeStart);
+    }
+
+    function drawRoll(canvas, notes, side) {
+      const ctx = canvas.getContext("2d");
+      const w = canvas.width;
+      const h = canvas.height;
+      const dpr = window.devicePixelRatio || 1;
+      ctx.setTransform(1, 0, 0, 1, 0, 0);
+      ctx.clearRect(0, 0, w, h);
+      ctx.scale(dpr, dpr);
+      const cssW = w / dpr;
+      const cssH = h / dpr;
+
+      ctx.fillStyle = "#1e2228";
+      ctx.fillRect(0, 0, cssW, cssH);
+
+      // grid
+      ctx.strokeStyle = "#2e343e";
+      ctx.lineWidth = 1;
+      const beatStep = 1;
+      for (let t = Math.ceil(view.timeStart); t <= view.timeEnd; t += beatStep) {
+        const x = timeToX(t, cssW);
+        ctx.beginPath();
+        ctx.moveTo(x, 0);
+        ctx.lineTo(x, cssH);
+        ctx.stroke();
+      }
+      for (let p = view.pitchMin; p <= view.pitchMax; p++) {
+        if (p % 12 === 0) {
+          const y = pitchToY(p, cssH);
+          ctx.beginPath();
+          ctx.moveTo(view.paddingLeft, y);
+          ctx.lineTo(cssW, y);
+          ctx.stroke();
+        }
+      }
+
+      // pitch labels
+      ctx.fillStyle = "#9aa0a6";
+      ctx.font = "10px Segoe UI, sans-serif";
+      ctx.textAlign = "right";
+      for (let p = view.pitchMin; p <= view.pitchMax; p++) {
+        if (p % 12 === 0) {
+          const y = pitchToY(p, cssH);
+          ctx.fillText(pitchName(p), view.paddingLeft - 4, y + 3);
+        }
+      }
+
+      // time labels
+      ctx.textAlign = "center";
+      for (let t = Math.ceil(view.timeStart); t <= view.timeEnd; t += beatStep) {
+        const x = timeToX(t, cssW);
+        ctx.fillText(t.toFixed(1) + "s", x, cssH - 4);
+      }
+
+      const rowH = Math.max(3, (cssH - view.paddingTop - view.paddingBottom) / (view.pitchMax - view.pitchMin + 1) * 0.85);
+
+      for (const note of notes) {
+        const x0 = timeToX(note.onset, cssW);
+        const x1 = timeToX(note.offset, cssW);
+        const y = pitchToY(note.pitch, cssH);
+        const isSelected =
+          (side === "score" && note.index === selectedScoreIdx) ||
+          (side === "perf" && note.index === selectedPerfIdx);
+
+        const width = Math.max(x1 - x0, 4);
+        if (isSelected) {
+          ctx.fillStyle = side === "score" ? "#4a9eff" : "#ff9f4a";
+          ctx.strokeStyle = "#ffffff";
+          ctx.lineWidth = 2;
+        } else {
+          ctx.fillStyle = side === "score" ? "#3a5f8a" : "#8a5f3a";
+          ctx.strokeStyle = "#5a6a7a";
+          ctx.lineWidth = 1;
+        }
+        ctx.fillRect(x0, y - rowH / 2, width, rowH);
+        ctx.strokeRect(x0, y - rowH / 2, width, rowH);
+
+        if (isSelected) {
+          ctx.fillStyle = "#fff";
+          ctx.font = "bold 10px Segoe UI, sans-serif";
+          ctx.textAlign = "left";
+          ctx.fillText("#" + note.index, x0 + 2, y - rowH / 2 - 2);
+        }
+      }
+    }
+
+    function drawAll() {
+      if (!data) return;
+      drawRoll(scoreCanvas, data.scoreNotes, "score");
+      drawRoll(perfCanvas, data.perfNotes, "perf");
+    }
+
+    function hitTest(notes, x, y, cssW, cssH) {
+      const rowH = Math.max(6, (cssH - view.paddingTop - view.paddingBottom) / (view.pitchMax - view.pitchMin + 1));
+      const clickPitch = yToPitch(y, cssH);
+      let best = null;
+      let bestDist = Infinity;
+      for (const note of notes) {
+        const x0 = timeToX(note.onset, cssW);
+        const x1 = timeToX(note.offset, cssW);
+        const ny = pitchToY(note.pitch, cssH);
+        if (x >= x0 - 2 && x <= Math.max(x1, x0 + 4) + 2 && Math.abs(y - ny) <= rowH) {
+          const dist = Math.abs(clickPitch - note.pitch);
+          if (dist < bestDist) {
+            bestDist = dist;
+            best = note;
+          }
+        }
+      }
+      return best;
+    }
+
+    function setupPanZoom(wrap, canvas, side) {
+      let dragging = false;
+      let lastX = 0;
+      let lastY = 0;
+
+      wrap.addEventListener("mousedown", (e) => {
+        dragging = true;
+        lastX = e.clientX;
+        lastY = e.clientY;
+      });
+      window.addEventListener("mouseup", () => { dragging = false; });
+      wrap.addEventListener("mousemove", (e) => {
+        if (!dragging) return;
+        const rect = canvas.getBoundingClientRect();
+        const dx = e.clientX - lastX;
+        const dy = e.clientY - lastY;
+        lastX = e.clientX;
+        lastY = e.clientY;
+        const span = view.timeEnd - view.timeStart;
+        view.timeStart -= (dx / rect.width) * span;
+        view.timeEnd -= (dx / rect.width) * span;
+        const pSpan = view.pitchMax - view.pitchMin;
+        view.pitchMin += (dy / rect.height) * pSpan;
+        view.pitchMax += (dy / rect.height) * pSpan;
+        drawAll();
+      });
+
+      wrap.addEventListener("wheel", (e) => {
+        e.preventDefault();
+        const rect = canvas.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const t = xToTime(x, rect.width);
+        const factor = e.deltaY > 0 ? 1.12 : 1 / 1.12;
+        const span = view.timeEnd - view.timeStart;
+        const newSpan = span * factor;
+        const frac = (t - view.timeStart) / span;
+        view.timeStart = t - frac * newSpan;
+        view.timeEnd = view.timeStart + newSpan;
+        if (view.timeStart < 0) {
+          view.timeEnd -= view.timeStart;
+          view.timeStart = 0;
+        }
+        drawAll();
+      }, { passive: false });
+
+      wrap.addEventListener("click", (e) => {
+        if (!data) return;
+        const rect = canvas.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        const notes = side === "score" ? data.scoreNotes : data.perfNotes;
+        const hit = hitTest(notes, x, y, rect.width, rect.height);
+        if (!hit) return;
+        if (side === "score") {
+          const pi = data.mapping[hit.index];
+          if (pi != null) selectPair(hit.index, pi);
+          else {
+            selectedScoreIdx = hit.index;
+            selectedPerfIdx = null;
+            drawAll();
+          }
+        } else {
+          const si = data.perfToScore[hit.index];
+          if (si != null) selectPair(si, hit.index);
+          else {
+            selectedPerfIdx = hit.index;
+            selectedScoreIdx = null;
+            drawAll();
+          }
+        }
+      });
+    }
+
+    document.getElementById("search").addEventListener("input", (e) => {
+      const q = e.target.value.trim().toLowerCase();
+      document.querySelectorAll("#mapping-body tr").forEach(tr => {
+        const text = tr.textContent.toLowerCase();
+        tr.style.display = !q || text.includes(q) ? "" : "none";
+      });
+    });
+
+    document.getElementById("btn-reset-view").addEventListener("click", () => {
+      if (!data) return;
+      const allTimes = [...data.scoreNotes, ...data.perfNotes].flatMap(n => [n.onset, n.offset]);
+      const allPitches = [...data.scoreNotes, ...data.perfNotes].map(n => n.pitch);
+      view.timeStart = 0;
+      view.timeEnd = Math.max(...allTimes, 1) * 1.02;
+      view.pitchMin = Math.min(...allPitches) - 2;
+      view.pitchMax = Math.max(...allPitches) + 2;
+      drawAll();
+    });
+
+    function stepMapping(dir) {
+      if (!filteredRows.length) return;
+      activeRowIndex = Math.max(0, Math.min(filteredRows.length - 1, activeRowIndex + dir));
+      const { si, pi } = filteredRows[activeRowIndex];
+      const tr = document.querySelector(`#mapping-body tr[data-si="${si}"][data-pi="${pi}"]`);
+      selectPair(si, pi, tr);
+    }
+
+    document.getElementById("btn-prev").addEventListener("click", () => stepMapping(-1));
+    document.getElementById("btn-next").addEventListener("click", () => stepMapping(1));
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowDown" || e.key === "ArrowRight") { e.preventDefault(); stepMapping(1); }
+      if (e.key === "ArrowUp" || e.key === "ArrowLeft") { e.preventDefault(); stepMapping(-1); }
+    });
+
+    document.getElementById("bundle-file").addEventListener("change", async (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const text = await file.text();
+      initFromBundle(JSON.parse(text));
+    });
+
+    window.addEventListener("resize", () => { resizeCanvases(); drawAll(); });
+
+    setupPanZoom(scoreWrap, scoreCanvas, "score");
+    setupPanZoom(perfWrap, perfCanvas, "perf");
+
+    // Embedded by generate_alignment_viewer.py (optional)
+    const EMBEDDED = __EMBEDDED_DATA__;
+    if (EMBEDDED) {
+      initFromBundle(EMBEDDED);
+    } else {
+      document.getElementById("load-panel").hidden = false;
+    }
+  </script>
+</body>
+</html>

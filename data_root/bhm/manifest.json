@@ -1,0 +1,2292 @@
+[
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_846",
+    "folder": "Bach/Fugue/bwv_846",
+    "performance": "Shi05M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_846/Shi05M.pt",
+    "num_notes": 762,
+    "num_matched": 739,
+    "match_frac": 0.9698
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_848",
+    "folder": "Bach/Fugue/bwv_848",
+    "performance": "Denisova06M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_848/Denisova06M.pt",
+    "num_notes": 1439,
+    "num_matched": 1414,
+    "match_frac": 0.9826
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_848",
+    "folder": "Bach/Fugue/bwv_848",
+    "performance": "Lee01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_848/Lee01M.pt",
+    "num_notes": 1439,
+    "num_matched": 1412,
+    "match_frac": 0.9812
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_848",
+    "folder": "Bach/Fugue/bwv_848",
+    "performance": "LeeSH01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_848/LeeSH01M.pt",
+    "num_notes": 1439,
+    "num_matched": 1409,
+    "match_frac": 0.9792
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_848",
+    "folder": "Bach/Fugue/bwv_848",
+    "performance": "Lin04M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_848/Lin04M.pt",
+    "num_notes": 1439,
+    "num_matched": 1405,
+    "match_frac": 0.9764
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_848",
+    "folder": "Bach/Fugue/bwv_848",
+    "performance": "Lou01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_848/Lou01M.pt",
+    "num_notes": 1439,
+    "num_matched": 1418,
+    "match_frac": 0.9854
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_848",
+    "folder": "Bach/Fugue/bwv_848",
+    "performance": "MiyashitaM01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_848/MiyashitaM01M.pt",
+    "num_notes": 1439,
+    "num_matched": 1414,
+    "match_frac": 0.9826
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_848",
+    "folder": "Bach/Fugue/bwv_848",
+    "performance": "Mizumoto03M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_848/Mizumoto03M.pt",
+    "num_notes": 1439,
+    "num_matched": 1408,
+    "match_frac": 0.9785
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_848",
+    "folder": "Bach/Fugue/bwv_848",
+    "performance": "SunY01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_848/SunY01M.pt",
+    "num_notes": 1439,
+    "num_matched": 1416,
+    "match_frac": 0.984
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_848",
+    "folder": "Bach/Fugue/bwv_848",
+    "performance": "Zhou01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_848/Zhou01M.pt",
+    "num_notes": 1439,
+    "num_matched": 1414,
+    "match_frac": 0.9826
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_854",
+    "folder": "Bach/Fugue/bwv_854",
+    "performance": "LuA01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_854/LuA01M.pt",
+    "num_notes": 733,
+    "num_matched": 730,
+    "match_frac": 0.9959
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_854",
+    "folder": "Bach/Fugue/bwv_854",
+    "performance": "MiyashitaM01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_854/MiyashitaM01M.pt",
+    "num_notes": 733,
+    "num_matched": 728,
+    "match_frac": 0.9932
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_854",
+    "folder": "Bach/Fugue/bwv_854",
+    "performance": "Ozaki01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_854/Ozaki01M.pt",
+    "num_notes": 733,
+    "num_matched": 730,
+    "match_frac": 0.9959
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_854",
+    "folder": "Bach/Fugue/bwv_854",
+    "performance": "Richardson01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_854/Richardson01M.pt",
+    "num_notes": 733,
+    "num_matched": 726,
+    "match_frac": 0.9905
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_854",
+    "folder": "Bach/Fugue/bwv_854",
+    "performance": "WangA01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_854/WangA01M.pt",
+    "num_notes": 733,
+    "num_matched": 728,
+    "match_frac": 0.9932
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_856",
+    "folder": "Bach/Fugue/bwv_856",
+    "performance": "LuoJ01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_856/LuoJ01M.pt",
+    "num_notes": 801,
+    "num_matched": 728,
+    "match_frac": 0.9089
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_857",
+    "folder": "Bach/Fugue/bwv_857",
+    "performance": "Bult-ItoS02M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_857/Bult-ItoS02M.pt",
+    "num_notes": 1338,
+    "num_matched": 1326,
+    "match_frac": 0.991
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_857",
+    "folder": "Bach/Fugue/bwv_857",
+    "performance": "Lan01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_857/Lan01M.pt",
+    "num_notes": 1338,
+    "num_matched": 1317,
+    "match_frac": 0.9843
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_857",
+    "folder": "Bach/Fugue/bwv_857",
+    "performance": "Lisiecki04M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_857/Lisiecki04M.pt",
+    "num_notes": 1338,
+    "num_matched": 1314,
+    "match_frac": 0.9821
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_857",
+    "folder": "Bach/Fugue/bwv_857",
+    "performance": "ToA01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_857/ToA01M.pt",
+    "num_notes": 1338,
+    "num_matched": 1326,
+    "match_frac": 0.991
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_857",
+    "folder": "Bach/Fugue/bwv_857",
+    "performance": "WangA01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_857/WangA01M.pt",
+    "num_notes": 1338,
+    "num_matched": 1321,
+    "match_frac": 0.9873
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_857",
+    "folder": "Bach/Fugue/bwv_857",
+    "performance": "YuP01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_857/YuP01M.pt",
+    "num_notes": 1338,
+    "num_matched": 1324,
+    "match_frac": 0.9895
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_858",
+    "folder": "Bach/Fugue/bwv_858",
+    "performance": "VuV01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_858/VuV01M.pt",
+    "num_notes": 937,
+    "num_matched": 872,
+    "match_frac": 0.9306
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_858",
+    "folder": "Bach/Fugue/bwv_858",
+    "performance": "Zhang01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_858/Zhang01M.pt",
+    "num_notes": 937,
+    "num_matched": 883,
+    "match_frac": 0.9424
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_860",
+    "folder": "Bach/Fugue/bwv_860",
+    "performance": "Ko04M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_860/Ko04M.pt",
+    "num_notes": 1844,
+    "num_matched": 1728,
+    "match_frac": 0.9371
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_860",
+    "folder": "Bach/Fugue/bwv_860",
+    "performance": "Nikiforov05M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_860/Nikiforov05M.pt",
+    "num_notes": 1844,
+    "num_matched": 1731,
+    "match_frac": 0.9387
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_860",
+    "folder": "Bach/Fugue/bwv_860",
+    "performance": "Tetzloff04M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_860/Tetzloff04M.pt",
+    "num_notes": 1844,
+    "num_matched": 1735,
+    "match_frac": 0.9409
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_860",
+    "folder": "Bach/Fugue/bwv_860",
+    "performance": "TuanS01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_860/TuanS01M.pt",
+    "num_notes": 1844,
+    "num_matched": 1720,
+    "match_frac": 0.9328
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_860",
+    "folder": "Bach/Fugue/bwv_860",
+    "performance": "YoungS01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_860/YoungS01M.pt",
+    "num_notes": 1844,
+    "num_matched": 1727,
+    "match_frac": 0.9366
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_860",
+    "folder": "Bach/Fugue/bwv_860",
+    "performance": "ZhangH04M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_860/ZhangH04M.pt",
+    "num_notes": 1844,
+    "num_matched": 1731,
+    "match_frac": 0.9387
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_862",
+    "folder": "Bach/Fugue/bwv_862",
+    "performance": "Song04M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_862/Song04M.pt",
+    "num_notes": 893,
+    "num_matched": 861,
+    "match_frac": 0.9642
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_863",
+    "folder": "Bach/Fugue/bwv_863",
+    "performance": "LeeN01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_863/LeeN01M.pt",
+    "num_notes": 803,
+    "num_matched": 783,
+    "match_frac": 0.9751
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_863",
+    "folder": "Bach/Fugue/bwv_863",
+    "performance": "Shychko01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_863/Shychko01M.pt",
+    "num_notes": 803,
+    "num_matched": 795,
+    "match_frac": 0.99
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_863",
+    "folder": "Bach/Fugue/bwv_863",
+    "performance": "TongB01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_863/TongB01M.pt",
+    "num_notes": 803,
+    "num_matched": 793,
+    "match_frac": 0.9875
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_864",
+    "folder": "Bach/Fugue/bwv_864",
+    "performance": "SunD01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_864/SunD01M.pt",
+    "num_notes": 1215,
+    "num_matched": 1182,
+    "match_frac": 0.9728
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_865",
+    "folder": "Bach/Fugue/bwv_865",
+    "performance": "Rizikov01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_865/Rizikov01M.pt",
+    "num_notes": 2462,
+    "num_matched": 2371,
+    "match_frac": 0.963
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_865",
+    "folder": "Bach/Fugue/bwv_865",
+    "performance": "Teo01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_865/Teo01M.pt",
+    "num_notes": 2462,
+    "num_matched": 2374,
+    "match_frac": 0.9643
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_865",
+    "folder": "Bach/Fugue/bwv_865",
+    "performance": "ZhangE01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_865/ZhangE01M.pt",
+    "num_notes": 2462,
+    "num_matched": 2345,
+    "match_frac": 0.9525
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_866",
+    "folder": "Bach/Fugue/bwv_866",
+    "performance": "SOLOM02.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_866/SOLOM02.pt",
+    "num_notes": 952,
+    "num_matched": 945,
+    "match_frac": 0.9926
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_867",
+    "folder": "Bach/Fugue/bwv_867",
+    "performance": "HuNY01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_867/HuNY01M.pt",
+    "num_notes": 774,
+    "num_matched": 735,
+    "match_frac": 0.9496
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_867",
+    "folder": "Bach/Fugue/bwv_867",
+    "performance": "Sham01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_867/Sham01M.pt",
+    "num_notes": 774,
+    "num_matched": 735,
+    "match_frac": 0.9496
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_868",
+    "folder": "Bach/Fugue/bwv_868",
+    "performance": "GonzalezJ05M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_868/GonzalezJ05M.pt",
+    "num_notes": 874,
+    "num_matched": 829,
+    "match_frac": 0.9485
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_870",
+    "folder": "Bach/Fugue/bwv_870",
+    "performance": "ChenW01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_870/ChenW01M.pt",
+    "num_notes": 1093,
+    "num_matched": 1052,
+    "match_frac": 0.9625
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_870",
+    "folder": "Bach/Fugue/bwv_870",
+    "performance": "LeeE01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_870/LeeE01M.pt",
+    "num_notes": 1093,
+    "num_matched": 1035,
+    "match_frac": 0.9469
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_870",
+    "folder": "Bach/Fugue/bwv_870",
+    "performance": "MaximovI01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_870/MaximovI01M.pt",
+    "num_notes": 1093,
+    "num_matched": 1051,
+    "match_frac": 0.9616
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_873",
+    "folder": "Bach/Fugue/bwv_873",
+    "performance": "Lisiecki02.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_873/Lisiecki02.pt",
+    "num_notes": 1393,
+    "num_matched": 1350,
+    "match_frac": 0.9691
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_873",
+    "folder": "Bach/Fugue/bwv_873",
+    "performance": "Lisiecki13M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_873/Lisiecki13M.pt",
+    "num_notes": 1393,
+    "num_matched": 1349,
+    "match_frac": 0.9684
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_874",
+    "folder": "Bach/Fugue/bwv_874",
+    "performance": "BianF01.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_874/BianF01.pt",
+    "num_notes": 875,
+    "num_matched": 858,
+    "match_frac": 0.9806
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_874",
+    "folder": "Bach/Fugue/bwv_874",
+    "performance": "Kurz01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_874/Kurz01M.pt",
+    "num_notes": 875,
+    "num_matched": 854,
+    "match_frac": 0.976
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_874",
+    "folder": "Bach/Fugue/bwv_874",
+    "performance": "WongWY01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_874/WongWY01M.pt",
+    "num_notes": 875,
+    "num_matched": 858,
+    "match_frac": 0.9806
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_875",
+    "folder": "Bach/Fugue/bwv_875",
+    "performance": "Ahfat01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_875/Ahfat01M.pt",
+    "num_notes": 803,
+    "num_matched": 785,
+    "match_frac": 0.9776
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_875",
+    "folder": "Bach/Fugue/bwv_875",
+    "performance": "CaoJ01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_875/CaoJ01M.pt",
+    "num_notes": 803,
+    "num_matched": 785,
+    "match_frac": 0.9776
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_876",
+    "folder": "Bach/Fugue/bwv_876",
+    "performance": "SirajA01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_876/SirajA01M.pt",
+    "num_notes": 707,
+    "num_matched": 685,
+    "match_frac": 0.9689
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_876",
+    "folder": "Bach/Fugue/bwv_876",
+    "performance": "Song01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_876/Song01M.pt",
+    "num_notes": 707,
+    "num_matched": 700,
+    "match_frac": 0.9901
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_880",
+    "folder": "Bach/Fugue/bwv_880",
+    "performance": "LeungR01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_880/LeungR01M.pt",
+    "num_notes": 978,
+    "num_matched": 968,
+    "match_frac": 0.9898
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_880",
+    "folder": "Bach/Fugue/bwv_880",
+    "performance": "Sun02.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_880/Sun02.pt",
+    "num_notes": 978,
+    "num_matched": 966,
+    "match_frac": 0.9877
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_880",
+    "folder": "Bach/Fugue/bwv_880",
+    "performance": "WangA04M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_880/WangA04M.pt",
+    "num_notes": 978,
+    "num_matched": 964,
+    "match_frac": 0.9857
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_883",
+    "folder": "Bach/Fugue/bwv_883",
+    "performance": "GuoE01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_883/GuoE01M.pt",
+    "num_notes": 1424,
+    "num_matched": 1413,
+    "match_frac": 0.9923
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_883",
+    "folder": "Bach/Fugue/bwv_883",
+    "performance": "Herbert02.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_883/Herbert02.pt",
+    "num_notes": 1424,
+    "num_matched": 1409,
+    "match_frac": 0.9895
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_883",
+    "folder": "Bach/Fugue/bwv_883",
+    "performance": "KaiRuiR03.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_883/KaiRuiR03.pt",
+    "num_notes": 1424,
+    "num_matched": 1408,
+    "match_frac": 0.9888
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_883",
+    "folder": "Bach/Fugue/bwv_883",
+    "performance": "Khmara04.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_883/Khmara04.pt",
+    "num_notes": 1424,
+    "num_matched": 1404,
+    "match_frac": 0.986
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_883",
+    "folder": "Bach/Fugue/bwv_883",
+    "performance": "Lim01.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_883/Lim01.pt",
+    "num_notes": 1424,
+    "num_matched": 1402,
+    "match_frac": 0.9846
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_883",
+    "folder": "Bach/Fugue/bwv_883",
+    "performance": "LuM01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_883/LuM01M.pt",
+    "num_notes": 1424,
+    "num_matched": 1415,
+    "match_frac": 0.9937
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_884",
+    "folder": "Bach/Fugue/bwv_884",
+    "performance": "LiA01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_884/LiA01M.pt",
+    "num_notes": 755,
+    "num_matched": 726,
+    "match_frac": 0.9616
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_885",
+    "folder": "Bach/Fugue/bwv_885",
+    "performance": "Chon02.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_885/Chon02.pt",
+    "num_notes": 1660,
+    "num_matched": 1628,
+    "match_frac": 0.9807
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_885",
+    "folder": "Bach/Fugue/bwv_885",
+    "performance": "Guo01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_885/Guo01M.pt",
+    "num_notes": 1660,
+    "num_matched": 1638,
+    "match_frac": 0.9867
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_885",
+    "folder": "Bach/Fugue/bwv_885",
+    "performance": "Huang04M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_885/Huang04M.pt",
+    "num_notes": 1660,
+    "num_matched": 1637,
+    "match_frac": 0.9861
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_885",
+    "folder": "Bach/Fugue/bwv_885",
+    "performance": "JeonH01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_885/JeonH01M.pt",
+    "num_notes": 1660,
+    "num_matched": 1630,
+    "match_frac": 0.9819
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_885",
+    "folder": "Bach/Fugue/bwv_885",
+    "performance": "SINKEV01.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_885/SINKEV01.pt",
+    "num_notes": 1660,
+    "num_matched": 1638,
+    "match_frac": 0.9867
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_885",
+    "folder": "Bach/Fugue/bwv_885",
+    "performance": "SINKEV06.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_885/SINKEV06.pt",
+    "num_notes": 1660,
+    "num_matched": 1639,
+    "match_frac": 0.9873
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_887",
+    "folder": "Bach/Fugue/bwv_887",
+    "performance": "LiYZ01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_887/LiYZ01M.pt",
+    "num_notes": 1588,
+    "num_matched": 1573,
+    "match_frac": 0.9906
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_888",
+    "folder": "Bach/Fugue/bwv_888",
+    "performance": "ZhaoK01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_888/ZhaoK01M.pt",
+    "num_notes": 755,
+    "num_matched": 746,
+    "match_frac": 0.9881
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_889",
+    "folder": "Bach/Fugue/bwv_889",
+    "performance": "Giesbrecht01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_889/Giesbrecht01M.pt",
+    "num_notes": 823,
+    "num_matched": 812,
+    "match_frac": 0.9866
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_889",
+    "folder": "Bach/Fugue/bwv_889",
+    "performance": "LiuY01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_889/LiuY01M.pt",
+    "num_notes": 823,
+    "num_matched": 812,
+    "match_frac": 0.9866
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_889",
+    "folder": "Bach/Fugue/bwv_889",
+    "performance": "MunA01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_889/MunA01M.pt",
+    "num_notes": 823,
+    "num_matched": 813,
+    "match_frac": 0.9878
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_889",
+    "folder": "Bach/Fugue/bwv_889",
+    "performance": "Wang01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_889/Wang01M.pt",
+    "num_notes": 823,
+    "num_matched": 814,
+    "match_frac": 0.9891
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_889",
+    "folder": "Bach/Fugue/bwv_889",
+    "performance": "YangY02M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_889/YangY02M.pt",
+    "num_notes": 823,
+    "num_matched": 810,
+    "match_frac": 0.9842
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_889",
+    "folder": "Bach/Fugue/bwv_889",
+    "performance": "ZhangW02M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_889/ZhangW02M.pt",
+    "num_notes": 823,
+    "num_matched": 813,
+    "match_frac": 0.9878
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_891",
+    "folder": "Bach/Fugue/bwv_891",
+    "performance": "Duepree06M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_891/Duepree06M.pt",
+    "num_notes": 1755,
+    "num_matched": 1745,
+    "match_frac": 0.9943
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_892",
+    "folder": "Bach/Fugue/bwv_892",
+    "performance": "Hou01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_892/Hou01M.pt",
+    "num_notes": 1319,
+    "num_matched": 1298,
+    "match_frac": 0.9841
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_892",
+    "folder": "Bach/Fugue/bwv_892",
+    "performance": "KabuliL01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_892/KabuliL01M.pt",
+    "num_notes": 1319,
+    "num_matched": 1303,
+    "match_frac": 0.9879
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_893",
+    "folder": "Bach/Fugue/bwv_893",
+    "performance": "Kleisen04M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_893/Kleisen04M.pt",
+    "num_notes": 1031,
+    "num_matched": 983,
+    "match_frac": 0.9534
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_893",
+    "folder": "Bach/Fugue/bwv_893",
+    "performance": "Levitsky04M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_893/Levitsky04M.pt",
+    "num_notes": 1031,
+    "num_matched": 1012,
+    "match_frac": 0.9816
+  },
+  {
+    "composer": "Bach",
+    "title": "Fugue_bwv_893",
+    "folder": "Bach/Fugue/bwv_893",
+    "performance": "Wong01M.mid",
+    "path": "data_root/bhm/Bach/Fugue_bwv_893/Wong01M.pt",
+    "num_notes": 1031,
+    "num_matched": 1010,
+    "match_frac": 0.9796
+  },
+  {
+    "composer": "Bach",
+    "title": "Italian_concerto",
+    "folder": "Bach/Italian_concerto",
+    "performance": "KyykhynenT03.mid",
+    "path": "data_root/bhm/Bach/Italian_concerto/KyykhynenT03.pt",
+    "num_notes": 1089,
+    "num_matched": 692,
+    "match_frac": 0.6354
+  },
+  {
+    "composer": "Bach",
+    "title": "Italian_concerto",
+    "folder": "Bach/Italian_concerto",
+    "performance": "LeeN07.mid",
+    "path": "data_root/bhm/Bach/Italian_concerto/LeeN07.pt",
+    "num_notes": 1089,
+    "num_matched": 692,
+    "match_frac": 0.6354
+  },
+  {
+    "composer": "Bach",
+    "title": "Italian_concerto",
+    "folder": "Bach/Italian_concerto",
+    "performance": "TanakaM03.mid",
+    "path": "data_root/bhm/Bach/Italian_concerto/TanakaM03.pt",
+    "num_notes": 1089,
+    "num_matched": 696,
+    "match_frac": 0.6391
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_846",
+    "folder": "Bach/Prelude/bwv_846",
+    "performance": "Shi05M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_846/Shi05M.pt",
+    "num_notes": 549,
+    "num_matched": 547,
+    "match_frac": 0.9964
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_848",
+    "folder": "Bach/Prelude/bwv_848",
+    "performance": "Denisova06M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_848/Denisova06M.pt",
+    "num_notes": 810,
+    "num_matched": 808,
+    "match_frac": 0.9975
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_848",
+    "folder": "Bach/Prelude/bwv_848",
+    "performance": "Lee01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_848/Lee01M.pt",
+    "num_notes": 810,
+    "num_matched": 807,
+    "match_frac": 0.9963
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_848",
+    "folder": "Bach/Prelude/bwv_848",
+    "performance": "LeeSH01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_848/LeeSH01M.pt",
+    "num_notes": 810,
+    "num_matched": 808,
+    "match_frac": 0.9975
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_848",
+    "folder": "Bach/Prelude/bwv_848",
+    "performance": "Lin04M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_848/Lin04M.pt",
+    "num_notes": 810,
+    "num_matched": 807,
+    "match_frac": 0.9963
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_848",
+    "folder": "Bach/Prelude/bwv_848",
+    "performance": "Lou01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_848/Lou01M.pt",
+    "num_notes": 810,
+    "num_matched": 810,
+    "match_frac": 1.0
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_848",
+    "folder": "Bach/Prelude/bwv_848",
+    "performance": "MiyashitaM01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_848/MiyashitaM01M.pt",
+    "num_notes": 810,
+    "num_matched": 806,
+    "match_frac": 0.9951
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_848",
+    "folder": "Bach/Prelude/bwv_848",
+    "performance": "Mizumoto03M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_848/Mizumoto03M.pt",
+    "num_notes": 810,
+    "num_matched": 806,
+    "match_frac": 0.9951
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_848",
+    "folder": "Bach/Prelude/bwv_848",
+    "performance": "SunY01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_848/SunY01M.pt",
+    "num_notes": 810,
+    "num_matched": 809,
+    "match_frac": 0.9988
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_848",
+    "folder": "Bach/Prelude/bwv_848",
+    "performance": "Zhou01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_848/Zhou01M.pt",
+    "num_notes": 810,
+    "num_matched": 808,
+    "match_frac": 0.9975
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_854",
+    "folder": "Bach/Prelude/bwv_854",
+    "performance": "LuA01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_854/LuA01M.pt",
+    "num_notes": 476,
+    "num_matched": 450,
+    "match_frac": 0.9454
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_854",
+    "folder": "Bach/Prelude/bwv_854",
+    "performance": "MiyashitaM01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_854/MiyashitaM01M.pt",
+    "num_notes": 476,
+    "num_matched": 442,
+    "match_frac": 0.9286
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_854",
+    "folder": "Bach/Prelude/bwv_854",
+    "performance": "Ozaki01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_854/Ozaki01M.pt",
+    "num_notes": 476,
+    "num_matched": 443,
+    "match_frac": 0.9307
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_854",
+    "folder": "Bach/Prelude/bwv_854",
+    "performance": "Richardson01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_854/Richardson01M.pt",
+    "num_notes": 476,
+    "num_matched": 444,
+    "match_frac": 0.9328
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_854",
+    "folder": "Bach/Prelude/bwv_854",
+    "performance": "WangA01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_854/WangA01M.pt",
+    "num_notes": 476,
+    "num_matched": 450,
+    "match_frac": 0.9454
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_856",
+    "folder": "Bach/Prelude/bwv_856",
+    "performance": "LuoJ01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_856/LuoJ01M.pt",
+    "num_notes": 1071,
+    "num_matched": 817,
+    "match_frac": 0.7628
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_857",
+    "folder": "Bach/Prelude/bwv_857",
+    "performance": "Bult-ItoS02M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_857/Bult-ItoS02M.pt",
+    "num_notes": 619,
+    "num_matched": 544,
+    "match_frac": 0.8788
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_857",
+    "folder": "Bach/Prelude/bwv_857",
+    "performance": "Lan01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_857/Lan01M.pt",
+    "num_notes": 619,
+    "num_matched": 556,
+    "match_frac": 0.8982
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_857",
+    "folder": "Bach/Prelude/bwv_857",
+    "performance": "Lisiecki04M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_857/Lisiecki04M.pt",
+    "num_notes": 619,
+    "num_matched": 545,
+    "match_frac": 0.8805
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_857",
+    "folder": "Bach/Prelude/bwv_857",
+    "performance": "ToA01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_857/ToA01M.pt",
+    "num_notes": 619,
+    "num_matched": 548,
+    "match_frac": 0.8853
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_857",
+    "folder": "Bach/Prelude/bwv_857",
+    "performance": "WangA01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_857/WangA01M.pt",
+    "num_notes": 619,
+    "num_matched": 525,
+    "match_frac": 0.8481
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_857",
+    "folder": "Bach/Prelude/bwv_857",
+    "performance": "YuP01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_857/YuP01M.pt",
+    "num_notes": 619,
+    "num_matched": 547,
+    "match_frac": 0.8837
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_858",
+    "folder": "Bach/Prelude/bwv_858",
+    "performance": "VuV01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_858/VuV01M.pt",
+    "num_notes": 497,
+    "num_matched": 427,
+    "match_frac": 0.8592
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_858",
+    "folder": "Bach/Prelude/bwv_858",
+    "performance": "Zhang01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_858/Zhang01M.pt",
+    "num_notes": 497,
+    "num_matched": 462,
+    "match_frac": 0.9296
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_860",
+    "folder": "Bach/Prelude/bwv_860",
+    "performance": "Ko04M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_860/Ko04M.pt",
+    "num_notes": 603,
+    "num_matched": 394,
+    "match_frac": 0.6534
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_860",
+    "folder": "Bach/Prelude/bwv_860",
+    "performance": "Nikiforov05M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_860/Nikiforov05M.pt",
+    "num_notes": 603,
+    "num_matched": 387,
+    "match_frac": 0.6418
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_860",
+    "folder": "Bach/Prelude/bwv_860",
+    "performance": "Tetzloff04M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_860/Tetzloff04M.pt",
+    "num_notes": 603,
+    "num_matched": 392,
+    "match_frac": 0.6501
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_860",
+    "folder": "Bach/Prelude/bwv_860",
+    "performance": "TuanS01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_860/TuanS01M.pt",
+    "num_notes": 603,
+    "num_matched": 393,
+    "match_frac": 0.6517
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_860",
+    "folder": "Bach/Prelude/bwv_860",
+    "performance": "YoungS01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_860/YoungS01M.pt",
+    "num_notes": 603,
+    "num_matched": 391,
+    "match_frac": 0.6484
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_860",
+    "folder": "Bach/Prelude/bwv_860",
+    "performance": "ZhangH04M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_860/ZhangH04M.pt",
+    "num_notes": 603,
+    "num_matched": 390,
+    "match_frac": 0.6468
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_862",
+    "folder": "Bach/Prelude/bwv_862",
+    "performance": "Song04M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_862/Song04M.pt",
+    "num_notes": 702,
+    "num_matched": 672,
+    "match_frac": 0.9573
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_863",
+    "folder": "Bach/Prelude/bwv_863",
+    "performance": "LeeN01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_863/LeeN01M.pt",
+    "num_notes": 576,
+    "num_matched": 557,
+    "match_frac": 0.967
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_863",
+    "folder": "Bach/Prelude/bwv_863",
+    "performance": "Shychko01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_863/Shychko01M.pt",
+    "num_notes": 576,
+    "num_matched": 561,
+    "match_frac": 0.974
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_863",
+    "folder": "Bach/Prelude/bwv_863",
+    "performance": "TongB01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_863/TongB01M.pt",
+    "num_notes": 576,
+    "num_matched": 562,
+    "match_frac": 0.9757
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_864",
+    "folder": "Bach/Prelude/bwv_864",
+    "performance": "SunD01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_864/SunD01M.pt",
+    "num_notes": 626,
+    "num_matched": 609,
+    "match_frac": 0.9728
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_865",
+    "folder": "Bach/Prelude/bwv_865",
+    "performance": "Rizikov01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_865/Rizikov01M.pt",
+    "num_notes": 613,
+    "num_matched": 608,
+    "match_frac": 0.9918
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_865",
+    "folder": "Bach/Prelude/bwv_865",
+    "performance": "Teo01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_865/Teo01M.pt",
+    "num_notes": 613,
+    "num_matched": 608,
+    "match_frac": 0.9918
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_865",
+    "folder": "Bach/Prelude/bwv_865",
+    "performance": "ZhangE01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_865/ZhangE01M.pt",
+    "num_notes": 613,
+    "num_matched": 605,
+    "match_frac": 0.9869
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_866",
+    "folder": "Bach/Prelude/bwv_866",
+    "performance": "SOLOM02.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_866/SOLOM02.pt",
+    "num_notes": 635,
+    "num_matched": 631,
+    "match_frac": 0.9937
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_867",
+    "folder": "Bach/Prelude/bwv_867",
+    "performance": "HuNY01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_867/HuNY01M.pt",
+    "num_notes": 782,
+    "num_matched": 763,
+    "match_frac": 0.9757
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_867",
+    "folder": "Bach/Prelude/bwv_867",
+    "performance": "Sham01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_867/Sham01M.pt",
+    "num_notes": 782,
+    "num_matched": 772,
+    "match_frac": 0.9872
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_868",
+    "folder": "Bach/Prelude/bwv_868",
+    "performance": "GonzalezJ05M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_868/GonzalezJ05M.pt",
+    "num_notes": 417,
+    "num_matched": 411,
+    "match_frac": 0.9856
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_870",
+    "folder": "Bach/Prelude/bwv_870",
+    "performance": "ChenW01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_870/ChenW01M.pt",
+    "num_notes": 835,
+    "num_matched": 831,
+    "match_frac": 0.9952
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_870",
+    "folder": "Bach/Prelude/bwv_870",
+    "performance": "LeeE01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_870/LeeE01M.pt",
+    "num_notes": 835,
+    "num_matched": 831,
+    "match_frac": 0.9952
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_870",
+    "folder": "Bach/Prelude/bwv_870",
+    "performance": "MaximovI01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_870/MaximovI01M.pt",
+    "num_notes": 835,
+    "num_matched": 829,
+    "match_frac": 0.9928
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_873",
+    "folder": "Bach/Prelude/bwv_873",
+    "performance": "Lisiecki02.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_873/Lisiecki02.pt",
+    "num_notes": 1776,
+    "num_matched": 1297,
+    "match_frac": 0.7303
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_873",
+    "folder": "Bach/Prelude/bwv_873",
+    "performance": "Lisiecki13M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_873/Lisiecki13M.pt",
+    "num_notes": 1776,
+    "num_matched": 1298,
+    "match_frac": 0.7309
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_874",
+    "folder": "Bach/Prelude/bwv_874",
+    "performance": "BianF01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_874/BianF01M.pt",
+    "num_notes": 1574,
+    "num_matched": 1521,
+    "match_frac": 0.9663
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_874",
+    "folder": "Bach/Prelude/bwv_874",
+    "performance": "WongWY01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_874/WongWY01M.pt",
+    "num_notes": 1574,
+    "num_matched": 1529,
+    "match_frac": 0.9714
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_875",
+    "folder": "Bach/Prelude/bwv_875",
+    "performance": "Ahfat01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_875/Ahfat01M.pt",
+    "num_notes": 1081,
+    "num_matched": 1072,
+    "match_frac": 0.9917
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_875",
+    "folder": "Bach/Prelude/bwv_875",
+    "performance": "CaoJ01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_875/CaoJ01M.pt",
+    "num_notes": 1081,
+    "num_matched": 1074,
+    "match_frac": 0.9935
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_875",
+    "folder": "Bach/Prelude/bwv_875",
+    "performance": "HONG04M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_875/HONG04M.pt",
+    "num_notes": 1081,
+    "num_matched": 1077,
+    "match_frac": 0.9963
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_876",
+    "folder": "Bach/Prelude/bwv_876",
+    "performance": "SirajA01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_876/SirajA01M.pt",
+    "num_notes": 930,
+    "num_matched": 905,
+    "match_frac": 0.9731
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_876",
+    "folder": "Bach/Prelude/bwv_876",
+    "performance": "Song01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_876/Song01M.pt",
+    "num_notes": 930,
+    "num_matched": 909,
+    "match_frac": 0.9774
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_880",
+    "folder": "Bach/Prelude/bwv_880",
+    "performance": "LeungR01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_880/LeungR01M.pt",
+    "num_notes": 1249,
+    "num_matched": 1229,
+    "match_frac": 0.984
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_880",
+    "folder": "Bach/Prelude/bwv_880",
+    "performance": "Sun02.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_880/Sun02.pt",
+    "num_notes": 1249,
+    "num_matched": 1222,
+    "match_frac": 0.9784
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_880",
+    "folder": "Bach/Prelude/bwv_880",
+    "performance": "WangA04M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_880/WangA04M.pt",
+    "num_notes": 1249,
+    "num_matched": 1226,
+    "match_frac": 0.9816
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_883",
+    "folder": "Bach/Prelude/bwv_883",
+    "performance": "GuoE01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_883/GuoE01M.pt",
+    "num_notes": 888,
+    "num_matched": 882,
+    "match_frac": 0.9932
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_883",
+    "folder": "Bach/Prelude/bwv_883",
+    "performance": "Lim01.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_883/Lim01.pt",
+    "num_notes": 888,
+    "num_matched": 882,
+    "match_frac": 0.9932
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_883",
+    "folder": "Bach/Prelude/bwv_883",
+    "performance": "LuM01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_883/LuM01M.pt",
+    "num_notes": 888,
+    "num_matched": 877,
+    "match_frac": 0.9876
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_884",
+    "folder": "Bach/Prelude/bwv_884",
+    "performance": "LiA01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_884/LiA01M.pt",
+    "num_notes": 916,
+    "num_matched": 894,
+    "match_frac": 0.976
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_885",
+    "folder": "Bach/Prelude/bwv_885",
+    "performance": "Chon02.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_885/Chon02.pt",
+    "num_notes": 530,
+    "num_matched": 323,
+    "match_frac": 0.6094
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_885",
+    "folder": "Bach/Prelude/bwv_885",
+    "performance": "Guo01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_885/Guo01M.pt",
+    "num_notes": 530,
+    "num_matched": 326,
+    "match_frac": 0.6151
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_885",
+    "folder": "Bach/Prelude/bwv_885",
+    "performance": "Huang04M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_885/Huang04M.pt",
+    "num_notes": 530,
+    "num_matched": 327,
+    "match_frac": 0.617
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_885",
+    "folder": "Bach/Prelude/bwv_885",
+    "performance": "JeonH01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_885/JeonH01M.pt",
+    "num_notes": 530,
+    "num_matched": 323,
+    "match_frac": 0.6094
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_885",
+    "folder": "Bach/Prelude/bwv_885",
+    "performance": "SINKEV01.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_885/SINKEV01.pt",
+    "num_notes": 530,
+    "num_matched": 333,
+    "match_frac": 0.6283
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_885",
+    "folder": "Bach/Prelude/bwv_885",
+    "performance": "SINKEV06.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_885/SINKEV06.pt",
+    "num_notes": 530,
+    "num_matched": 333,
+    "match_frac": 0.6283
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_887",
+    "folder": "Bach/Prelude/bwv_887",
+    "performance": "LiYZ01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_887/LiYZ01M.pt",
+    "num_notes": 1314,
+    "num_matched": 1291,
+    "match_frac": 0.9825
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_888",
+    "folder": "Bach/Prelude/bwv_888",
+    "performance": "ZhaoK01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_888/ZhaoK01M.pt",
+    "num_notes": 690,
+    "num_matched": 676,
+    "match_frac": 0.9797
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_889",
+    "folder": "Bach/Prelude/bwv_889",
+    "performance": "Giesbrecht01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_889/Giesbrecht01M.pt",
+    "num_notes": 780,
+    "num_matched": 774,
+    "match_frac": 0.9923
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_889",
+    "folder": "Bach/Prelude/bwv_889",
+    "performance": "LiuY01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_889/LiuY01M.pt",
+    "num_notes": 780,
+    "num_matched": 775,
+    "match_frac": 0.9936
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_889",
+    "folder": "Bach/Prelude/bwv_889",
+    "performance": "MunA01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_889/MunA01M.pt",
+    "num_notes": 780,
+    "num_matched": 776,
+    "match_frac": 0.9949
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_889",
+    "folder": "Bach/Prelude/bwv_889",
+    "performance": "Wang01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_889/Wang01M.pt",
+    "num_notes": 780,
+    "num_matched": 771,
+    "match_frac": 0.9885
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_889",
+    "folder": "Bach/Prelude/bwv_889",
+    "performance": "YangY02M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_889/YangY02M.pt",
+    "num_notes": 780,
+    "num_matched": 772,
+    "match_frac": 0.9897
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_889",
+    "folder": "Bach/Prelude/bwv_889",
+    "performance": "ZhangW02M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_889/ZhangW02M.pt",
+    "num_notes": 780,
+    "num_matched": 772,
+    "match_frac": 0.9897
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_891",
+    "folder": "Bach/Prelude/bwv_891",
+    "performance": "BLINOV04M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_891/BLINOV04M.pt",
+    "num_notes": 1189,
+    "num_matched": 1175,
+    "match_frac": 0.9882
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_891",
+    "folder": "Bach/Prelude/bwv_891",
+    "performance": "Duepree06M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_891/Duepree06M.pt",
+    "num_notes": 1189,
+    "num_matched": 1175,
+    "match_frac": 0.9882
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_892",
+    "folder": "Bach/Prelude/bwv_892",
+    "performance": "Hou01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_892/Hou01M.pt",
+    "num_notes": 1091,
+    "num_matched": 1071,
+    "match_frac": 0.9817
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_892",
+    "folder": "Bach/Prelude/bwv_892",
+    "performance": "KabuliL01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_892/KabuliL01M.pt",
+    "num_notes": 1091,
+    "num_matched": 1074,
+    "match_frac": 0.9844
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_893",
+    "folder": "Bach/Prelude/bwv_893",
+    "performance": "Kleisen04M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_893/Kleisen04M.pt",
+    "num_notes": 871,
+    "num_matched": 592,
+    "match_frac": 0.6797
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_893",
+    "folder": "Bach/Prelude/bwv_893",
+    "performance": "Levitsky04M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_893/Levitsky04M.pt",
+    "num_notes": 871,
+    "num_matched": 598,
+    "match_frac": 0.6866
+  },
+  {
+    "composer": "Bach",
+    "title": "Prelude_bwv_893",
+    "folder": "Bach/Prelude/bwv_893",
+    "performance": "Wong01M.mid",
+    "path": "data_root/bhm/Bach/Prelude_bwv_893/Wong01M.pt",
+    "num_notes": 871,
+    "num_matched": 590,
+    "match_frac": 0.6774
+  },
+  {
+    "composer": "Haydn",
+    "title": "Keyboard_Sonatas_31-1",
+    "folder": "Haydn/Keyboard_Sonatas/31-1",
+    "performance": "Masycheva01.mid",
+    "path": "data_root/bhm/Haydn/Keyboard_Sonatas_31-1/Masycheva01.pt",
+    "num_notes": 1576,
+    "num_matched": 1561,
+    "match_frac": 0.9905
+  },
+  {
+    "composer": "Haydn",
+    "title": "Keyboard_Sonatas_31-1",
+    "folder": "Haydn/Keyboard_Sonatas/31-1",
+    "performance": "SCHU02.mid",
+    "path": "data_root/bhm/Haydn/Keyboard_Sonatas_31-1/SCHU02.pt",
+    "num_notes": 1576,
+    "num_matched": 1551,
+    "match_frac": 0.9841
+  },
+  {
+    "composer": "Haydn",
+    "title": "Keyboard_Sonatas_31-1",
+    "folder": "Haydn/Keyboard_Sonatas/31-1",
+    "performance": "Song05M.mid",
+    "path": "data_root/bhm/Haydn/Keyboard_Sonatas_31-1/Song05M.pt",
+    "num_notes": 1576,
+    "num_matched": 1554,
+    "match_frac": 0.986
+  },
+  {
+    "composer": "Haydn",
+    "title": "Keyboard_Sonatas_31-1",
+    "folder": "Haydn/Keyboard_Sonatas/31-1",
+    "performance": "Zagalskaia02.mid",
+    "path": "data_root/bhm/Haydn/Keyboard_Sonatas_31-1/Zagalskaia02.pt",
+    "num_notes": 1576,
+    "num_matched": 1557,
+    "match_frac": 0.9879
+  },
+  {
+    "composer": "Haydn",
+    "title": "Keyboard_Sonatas_32-1",
+    "folder": "Haydn/Keyboard_Sonatas/32-1",
+    "performance": "Pavlovic02.mid",
+    "path": "data_root/bhm/Haydn/Keyboard_Sonatas_32-1/Pavlovic02.pt",
+    "num_notes": 2122,
+    "num_matched": 1026,
+    "match_frac": 0.4835
+  },
+  {
+    "composer": "Haydn",
+    "title": "Keyboard_Sonatas_32-1",
+    "folder": "Haydn/Keyboard_Sonatas/32-1",
+    "performance": "SUDBIN01.mid",
+    "path": "data_root/bhm/Haydn/Keyboard_Sonatas_32-1/SUDBIN01.pt",
+    "num_notes": 2122,
+    "num_matched": 973,
+    "match_frac": 0.4585
+  },
+  {
+    "composer": "Haydn",
+    "title": "Keyboard_Sonatas_32-1",
+    "folder": "Haydn/Keyboard_Sonatas/32-1_no_repeat",
+    "performance": "Goldberg01.mid",
+    "path": "data_root/bhm/Haydn/Keyboard_Sonatas_32-1/Goldberg01.pt",
+    "num_notes": 1504,
+    "num_matched": 1441,
+    "match_frac": 0.9581
+  },
+  {
+    "composer": "Haydn",
+    "title": "Keyboard_Sonatas_32-1",
+    "folder": "Haydn/Keyboard_Sonatas/32-1_no_repeat",
+    "performance": "Guzman01.mid",
+    "path": "data_root/bhm/Haydn/Keyboard_Sonatas_32-1/Guzman01.pt",
+    "num_notes": 1504,
+    "num_matched": 1439,
+    "match_frac": 0.9568
+  },
+  {
+    "composer": "Haydn",
+    "title": "Keyboard_Sonatas_32-1",
+    "folder": "Haydn/Keyboard_Sonatas/32-1_no_repeat",
+    "performance": "MCVEY01.mid",
+    "path": "data_root/bhm/Haydn/Keyboard_Sonatas_32-1/MCVEY01.pt",
+    "num_notes": 1504,
+    "num_matched": 1445,
+    "match_frac": 0.9608
+  },
+  {
+    "composer": "Haydn",
+    "title": "Keyboard_Sonatas_39-1",
+    "folder": "Haydn/Keyboard_Sonatas/39-1",
+    "performance": "Yarden02.mid",
+    "path": "data_root/bhm/Haydn/Keyboard_Sonatas_39-1/Yarden02.pt",
+    "num_notes": 1935,
+    "num_matched": 1894,
+    "match_frac": 0.9788
+  },
+  {
+    "composer": "Haydn",
+    "title": "Keyboard_Sonatas_39-1",
+    "folder": "Haydn/Keyboard_Sonatas/39-1",
+    "performance": "Yarden07M.mid",
+    "path": "data_root/bhm/Haydn/Keyboard_Sonatas_39-1/Yarden07M.pt",
+    "num_notes": 1935,
+    "num_matched": 1888,
+    "match_frac": 0.9757
+  },
+  {
+    "composer": "Haydn",
+    "title": "Keyboard_Sonatas_39-2",
+    "folder": "Haydn/Keyboard_Sonatas/39-2",
+    "performance": "Yarden07.mid",
+    "path": "data_root/bhm/Haydn/Keyboard_Sonatas_39-2/Yarden07.pt",
+    "num_notes": 2094,
+    "num_matched": 2066,
+    "match_frac": 0.9866
+  },
+  {
+    "composer": "Haydn",
+    "title": "Keyboard_Sonatas_39-3",
+    "folder": "Haydn/Keyboard_Sonatas/39-3",
+    "performance": "Yarden07M.mid",
+    "path": "data_root/bhm/Haydn/Keyboard_Sonatas_39-3/Yarden07M.pt",
+    "num_notes": 3140,
+    "num_matched": 3086,
+    "match_frac": 0.9828
+  },
+  {
+    "composer": "Haydn",
+    "title": "Keyboard_Sonatas_46-1",
+    "folder": "Haydn/Keyboard_Sonatas/46-1",
+    "performance": "Bach01.mid",
+    "path": "data_root/bhm/Haydn/Keyboard_Sonatas_46-1/Bach01.pt",
+    "num_notes": 2644,
+    "num_matched": 2618,
+    "match_frac": 0.9902
+  },
+  {
+    "composer": "Haydn",
+    "title": "Keyboard_Sonatas_46-1",
+    "folder": "Haydn/Keyboard_Sonatas/46-1",
+    "performance": "GORDEL01.mid",
+    "path": "data_root/bhm/Haydn/Keyboard_Sonatas_46-1/GORDEL01.pt",
+    "num_notes": 2644,
+    "num_matched": 2558,
+    "match_frac": 0.9675
+  },
+  {
+    "composer": "Haydn",
+    "title": "Keyboard_Sonatas_46-1",
+    "folder": "Haydn/Keyboard_Sonatas/46-1",
+    "performance": "Shilyaev01.mid",
+    "path": "data_root/bhm/Haydn/Keyboard_Sonatas_46-1/Shilyaev01.pt",
+    "num_notes": 2644,
+    "num_matched": 2582,
+    "match_frac": 0.9766
+  },
+  {
+    "composer": "Haydn",
+    "title": "Keyboard_Sonatas_46-1",
+    "folder": "Haydn/Keyboard_Sonatas/46-1",
+    "performance": "WongWY02M.mid",
+    "path": "data_root/bhm/Haydn/Keyboard_Sonatas_46-1/WongWY02M.pt",
+    "num_notes": 2644,
+    "num_matched": 2573,
+    "match_frac": 0.9731
+  },
+  {
+    "composer": "Haydn",
+    "title": "Keyboard_Sonatas_46-1",
+    "folder": "Haydn/Keyboard_Sonatas/46-1",
+    "performance": "YuP03M.mid",
+    "path": "data_root/bhm/Haydn/Keyboard_Sonatas_46-1/YuP03M.pt",
+    "num_notes": 2644,
+    "num_matched": 2573,
+    "match_frac": 0.9731
+  },
+  {
+    "composer": "Haydn",
+    "title": "Keyboard_Sonatas_48-1",
+    "folder": "Haydn/Keyboard_Sonatas/48-1",
+    "performance": "GarritsonL02M.mid",
+    "path": "data_root/bhm/Haydn/Keyboard_Sonatas_48-1/GarritsonL02M.pt",
+    "num_notes": 1974,
+    "num_matched": 1957,
+    "match_frac": 0.9914
+  },
+  {
+    "composer": "Haydn",
+    "title": "Keyboard_Sonatas_48-1",
+    "folder": "Haydn/Keyboard_Sonatas/48-1",
+    "performance": "PrjevalskayaM02M.mid",
+    "path": "data_root/bhm/Haydn/Keyboard_Sonatas_48-1/PrjevalskayaM02M.pt",
+    "num_notes": 1974,
+    "num_matched": 1956,
+    "match_frac": 0.9909
+  },
+  {
+    "composer": "Haydn",
+    "title": "Keyboard_Sonatas_48-2",
+    "folder": "Haydn/Keyboard_Sonatas/48-2",
+    "performance": "GarritsonL03M.mid",
+    "path": "data_root/bhm/Haydn/Keyboard_Sonatas_48-2/GarritsonL03M.pt",
+    "num_notes": 2816,
+    "num_matched": 2790,
+    "match_frac": 0.9908
+  },
+  {
+    "composer": "Haydn",
+    "title": "Keyboard_Sonatas_48-2",
+    "folder": "Haydn/Keyboard_Sonatas/48-2",
+    "performance": "PrjevalskayaM03M.mid",
+    "path": "data_root/bhm/Haydn/Keyboard_Sonatas_48-2/PrjevalskayaM03M.pt",
+    "num_notes": 2816,
+    "num_matched": 2796,
+    "match_frac": 0.9929
+  },
+  {
+    "composer": "Haydn",
+    "title": "Keyboard_Sonatas_49-1",
+    "folder": "Haydn/Keyboard_Sonatas/49-1",
+    "performance": "Hou01.mid",
+    "path": "data_root/bhm/Haydn/Keyboard_Sonatas_49-1/Hou01.pt",
+    "num_notes": 2647,
+    "num_matched": 2592,
+    "match_frac": 0.9792
+  },
+  {
+    "composer": "Haydn",
+    "title": "Keyboard_Sonatas_49-1",
+    "folder": "Haydn/Keyboard_Sonatas/49-1",
+    "performance": "LEE_K01.mid",
+    "path": "data_root/bhm/Haydn/Keyboard_Sonatas_49-1/LEE_K01.pt",
+    "num_notes": 2647,
+    "num_matched": 2596,
+    "match_frac": 0.9807
+  },
+  {
+    "composer": "Haydn",
+    "title": "Keyboard_Sonatas_49-1",
+    "folder": "Haydn/Keyboard_Sonatas/49-1",
+    "performance": "Soukhovetski01.mid",
+    "path": "data_root/bhm/Haydn/Keyboard_Sonatas_49-1/Soukhovetski01.pt",
+    "num_notes": 2647,
+    "num_matched": 2591,
+    "match_frac": 0.9788
+  },
+  {
+    "composer": "Haydn",
+    "title": "Keyboard_Sonatas_50-1",
+    "folder": "Haydn/Keyboard_Sonatas/50-1_no_repeat",
+    "performance": "Day01.mid",
+    "path": "data_root/bhm/Haydn/Keyboard_Sonatas_50-1/Day01.pt",
+    "num_notes": 3417,
+    "num_matched": 3341,
+    "match_frac": 0.9778
+  },
+  {
+    "composer": "Haydn",
+    "title": "Keyboard_Sonatas_50-1",
+    "folder": "Haydn/Keyboard_Sonatas/50-1_no_repeat",
+    "performance": "EVSTIO01.mid",
+    "path": "data_root/bhm/Haydn/Keyboard_Sonatas_50-1/EVSTIO01.pt",
+    "num_notes": 3417,
+    "num_matched": 1495,
+    "match_frac": 0.4375
+  },
+  {
+    "composer": "Haydn",
+    "title": "Keyboard_Sonatas_50-1",
+    "folder": "Haydn/Keyboard_Sonatas/50-1_no_repeat",
+    "performance": "GalantM02M.mid",
+    "path": "data_root/bhm/Haydn/Keyboard_Sonatas_50-1/GalantM02M.pt",
+    "num_notes": 3417,
+    "num_matched": 3351,
+    "match_frac": 0.9807
+  },
+  {
+    "composer": "Haydn",
+    "title": "Keyboard_Sonatas_50-1",
+    "folder": "Haydn/Keyboard_Sonatas/50-1_no_repeat",
+    "performance": "Georgieva01.mid",
+    "path": "data_root/bhm/Haydn/Keyboard_Sonatas_50-1/Georgieva01.pt",
+    "num_notes": 3417,
+    "num_matched": 3361,
+    "match_frac": 0.9836
+  },
+  {
+    "composer": "Haydn",
+    "title": "Keyboard_Sonatas_50-1",
+    "folder": "Haydn/Keyboard_Sonatas/50-1_no_repeat",
+    "performance": "Gorucan01.mid",
+    "path": "data_root/bhm/Haydn/Keyboard_Sonatas_50-1/Gorucan01.pt",
+    "num_notes": 3417,
+    "num_matched": 3323,
+    "match_frac": 0.9725
+  },
+  {
+    "composer": "Haydn",
+    "title": "Keyboard_Sonatas_50-1",
+    "folder": "Haydn/Keyboard_Sonatas/50-1_no_repeat",
+    "performance": "HSU01.mid",
+    "path": "data_root/bhm/Haydn/Keyboard_Sonatas_50-1/HSU01.pt",
+    "num_notes": 3417,
+    "num_matched": 3372,
+    "match_frac": 0.9868
+  },
+  {
+    "composer": "Haydn",
+    "title": "Keyboard_Sonatas_50-1",
+    "folder": "Haydn/Keyboard_Sonatas/50-1_no_repeat",
+    "performance": "HUAN_J01.mid",
+    "path": "data_root/bhm/Haydn/Keyboard_Sonatas_50-1/HUAN_J01.pt",
+    "num_notes": 3417,
+    "num_matched": 3366,
+    "match_frac": 0.9851
+  },
+  {
+    "composer": "Haydn",
+    "title": "Keyboard_Sonatas_50-1",
+    "folder": "Haydn/Keyboard_Sonatas/50-1_no_repeat",
+    "performance": "HamSY02M.mid",
+    "path": "data_root/bhm/Haydn/Keyboard_Sonatas_50-1/HamSY02M.pt",
+    "num_notes": 3417,
+    "num_matched": 3347,
+    "match_frac": 0.9795
+  },
+  {
+    "composer": "Haydn",
+    "title": "Keyboard_Sonatas_50-1",
+    "folder": "Haydn/Keyboard_Sonatas/50-1_no_repeat",
+    "performance": "Huang01.mid",
+    "path": "data_root/bhm/Haydn/Keyboard_Sonatas_50-1/Huang01.pt",
+    "num_notes": 3417,
+    "num_matched": 3349,
+    "match_frac": 0.9801
+  },
+  {
+    "composer": "Haydn",
+    "title": "Keyboard_Sonatas_50-1",
+    "folder": "Haydn/Keyboard_Sonatas/50-1_no_repeat",
+    "performance": "Huang05M.mid",
+    "path": "data_root/bhm/Haydn/Keyboard_Sonatas_50-1/Huang05M.pt",
+    "num_notes": 3417,
+    "num_matched": 3361,
+    "match_frac": 0.9836
+  },
+  {
+    "composer": "Haydn",
+    "title": "Keyboard_Sonatas_50-1",
+    "folder": "Haydn/Keyboard_Sonatas/50-1_no_repeat",
+    "performance": "JeonH03M.mid",
+    "path": "data_root/bhm/Haydn/Keyboard_Sonatas_50-1/JeonH03M.pt",
+    "num_notes": 3417,
+    "num_matched": 3352,
+    "match_frac": 0.981
+  },
+  {
+    "composer": "Haydn",
+    "title": "Keyboard_Sonatas_50-1",
+    "folder": "Haydn/Keyboard_Sonatas/50-1_no_repeat",
+    "performance": "KARYAG06M.mid",
+    "path": "data_root/bhm/Haydn/Keyboard_Sonatas_50-1/KARYAG06M.pt",
+    "num_notes": 3417,
+    "num_matched": 3360,
+    "match_frac": 0.9833
+  },
+  {
+    "composer": "Haydn",
+    "title": "Keyboard_Sonatas_50-1",
+    "folder": "Haydn/Keyboard_Sonatas/50-1_no_repeat",
+    "performance": "Kim01.mid",
+    "path": "data_root/bhm/Haydn/Keyboard_Sonatas_50-1/Kim01.pt",
+    "num_notes": 3417,
+    "num_matched": 3357,
+    "match_frac": 0.9824
+  },
+  {
+    "composer": "Haydn",
+    "title": "Keyboard_Sonatas_50-1",
+    "folder": "Haydn/Keyboard_Sonatas/50-1_no_repeat",
+    "performance": "Shi07M.mid",
+    "path": "data_root/bhm/Haydn/Keyboard_Sonatas_50-1/Shi07M.pt",
+    "num_notes": 3417,
+    "num_matched": 3362,
+    "match_frac": 0.9839
+  },
+  {
+    "composer": "Haydn",
+    "title": "Keyboard_Sonatas_50-1",
+    "folder": "Haydn/Keyboard_Sonatas/50-1_no_repeat",
+    "performance": "Tak01.mid",
+    "path": "data_root/bhm/Haydn/Keyboard_Sonatas_50-1/Tak01.pt",
+    "num_notes": 3417,
+    "num_matched": 3347,
+    "match_frac": 0.9795
+  },
+  {
+    "composer": "Haydn",
+    "title": "Keyboard_Sonatas_50-1",
+    "folder": "Haydn/Keyboard_Sonatas/50-1_no_repeat",
+    "performance": "Toscano03.mid",
+    "path": "data_root/bhm/Haydn/Keyboard_Sonatas_50-1/Toscano03.pt",
+    "num_notes": 3417,
+    "num_matched": 3350,
+    "match_frac": 0.9804
+  },
+  {
+    "composer": "Haydn",
+    "title": "Keyboard_Sonatas_50-1",
+    "folder": "Haydn/Keyboard_Sonatas/50-1_no_repeat",
+    "performance": "Verbaite01.mid",
+    "path": "data_root/bhm/Haydn/Keyboard_Sonatas_50-1/Verbaite01.pt",
+    "num_notes": 3417,
+    "num_matched": 3319,
+    "match_frac": 0.9713
+  },
+  {
+    "composer": "Haydn",
+    "title": "Keyboard_Sonatas_50-1",
+    "folder": "Haydn/Keyboard_Sonatas/50-1_no_repeat",
+    "performance": "YoungS02M.mid",
+    "path": "data_root/bhm/Haydn/Keyboard_Sonatas_50-1/YoungS02M.pt",
+    "num_notes": 3417,
+    "num_matched": 3334,
+    "match_frac": 0.9757
+  },
+  {
+    "composer": "Haydn",
+    "title": "Keyboard_Sonatas_6-1",
+    "folder": "Haydn/Keyboard_Sonatas/6-1",
+    "performance": "ChenC01.mid",
+    "path": "data_root/bhm/Haydn/Keyboard_Sonatas_6-1/ChenC01.pt",
+    "num_notes": 2234,
+    "num_matched": 2029,
+    "match_frac": 0.9082
+  },
+  {
+    "composer": "Mozart",
+    "title": "Fantasie_475",
+    "folder": "Mozart/Fantasie_475",
+    "performance": "Huangci05M.mid",
+    "path": "data_root/bhm/Mozart/Fantasie_475/Huangci05M.pt",
+    "num_notes": 3955,
+    "num_matched": 2621,
+    "match_frac": 0.6627
+  },
+  {
+    "composer": "Mozart",
+    "title": "Piano_Sonatas_11-3",
+    "folder": "Mozart/Piano_Sonatas/11-3",
+    "performance": "Stahievitch02.mid",
+    "path": "data_root/bhm/Mozart/Piano_Sonatas_11-3/Stahievitch02.pt",
+    "num_notes": 2832,
+    "num_matched": 1790,
+    "match_frac": 0.6321
+  },
+  {
+    "composer": "Mozart",
+    "title": "Piano_Sonatas_12-1",
+    "folder": "Mozart/Piano_Sonatas/12-1",
+    "performance": "ADIG01.mid",
+    "path": "data_root/bhm/Mozart/Piano_Sonatas_12-1/ADIG01.pt",
+    "num_notes": 2515,
+    "num_matched": 2474,
+    "match_frac": 0.9837
+  },
+  {
+    "composer": "Mozart",
+    "title": "Piano_Sonatas_12-1",
+    "folder": "Mozart/Piano_Sonatas/12-1",
+    "performance": "MunA03M.mid",
+    "path": "data_root/bhm/Mozart/Piano_Sonatas_12-1/MunA03M.pt",
+    "num_notes": 2515,
+    "num_matched": 2460,
+    "match_frac": 0.9781
+  },
+  {
+    "composer": "Mozart",
+    "title": "Piano_Sonatas_12-1",
+    "folder": "Mozart/Piano_Sonatas/12-1",
+    "performance": "TET01.mid",
+    "path": "data_root/bhm/Mozart/Piano_Sonatas_12-1/TET01.pt",
+    "num_notes": 2515,
+    "num_matched": 2462,
+    "match_frac": 0.9789
+  },
+  {
+    "composer": "Mozart",
+    "title": "Piano_Sonatas_12-1",
+    "folder": "Mozart/Piano_Sonatas/12-1",
+    "performance": "WuuE02M.mid",
+    "path": "data_root/bhm/Mozart/Piano_Sonatas_12-1/WuuE02M.pt",
+    "num_notes": 2515,
+    "num_matched": 2476,
+    "match_frac": 0.9845
+  },
+  {
+    "composer": "Mozart",
+    "title": "Piano_Sonatas_12-2",
+    "folder": "Mozart/Piano_Sonatas/12-2",
+    "performance": "MunA04.mid",
+    "path": "data_root/bhm/Mozart/Piano_Sonatas_12-2/MunA04.pt",
+    "num_notes": 1266,
+    "num_matched": 1240,
+    "match_frac": 0.9795
+  },
+  {
+    "composer": "Mozart",
+    "title": "Piano_Sonatas_12-2",
+    "folder": "Mozart/Piano_Sonatas/12-2",
+    "performance": "WuuE03.mid",
+    "path": "data_root/bhm/Mozart/Piano_Sonatas_12-2/WuuE03.pt",
+    "num_notes": 1266,
+    "num_matched": 1244,
+    "match_frac": 0.9826
+  },
+  {
+    "composer": "Mozart",
+    "title": "Piano_Sonatas_12-3",
+    "folder": "Mozart/Piano_Sonatas/12-3",
+    "performance": "BLINOV01.mid",
+    "path": "data_root/bhm/Mozart/Piano_Sonatas_12-3/BLINOV01.pt",
+    "num_notes": 2939,
+    "num_matched": 2891,
+    "match_frac": 0.9837
+  },
+  {
+    "composer": "Mozart",
+    "title": "Piano_Sonatas_12-3",
+    "folder": "Mozart/Piano_Sonatas/12-3",
+    "performance": "MunA05M.mid",
+    "path": "data_root/bhm/Mozart/Piano_Sonatas_12-3/MunA05M.pt",
+    "num_notes": 2939,
+    "num_matched": 2903,
+    "match_frac": 0.9878
+  },
+  {
+    "composer": "Mozart",
+    "title": "Piano_Sonatas_12-3",
+    "folder": "Mozart/Piano_Sonatas/12-3",
+    "performance": "WuuE04M.mid",
+    "path": "data_root/bhm/Mozart/Piano_Sonatas_12-3/WuuE04M.pt",
+    "num_notes": 2939,
+    "num_matched": 2916,
+    "match_frac": 0.9922
+  },
+  {
+    "composer": "Mozart",
+    "title": "Piano_Sonatas_8-1",
+    "folder": "Mozart/Piano_Sonatas/8-1",
+    "performance": "Bogdanovitch01.mid",
+    "path": "data_root/bhm/Mozart/Piano_Sonatas_8-1/Bogdanovitch01.pt",
+    "num_notes": 3356,
+    "num_matched": 3217,
+    "match_frac": 0.9586
+  },
+  {
+    "composer": "Mozart",
+    "title": "Piano_Sonatas_8-1",
+    "folder": "Mozart/Piano_Sonatas/8-1",
+    "performance": "Jia01.mid",
+    "path": "data_root/bhm/Mozart/Piano_Sonatas_8-1/Jia01.pt",
+    "num_notes": 3356,
+    "num_matched": 3257,
+    "match_frac": 0.9705
+  },
+  {
+    "composer": "Mozart",
+    "title": "Piano_Sonatas_8-1",
+    "folder": "Mozart/Piano_Sonatas/8-1",
+    "performance": "LEE_J03.mid",
+    "path": "data_root/bhm/Mozart/Piano_Sonatas_8-1/LEE_J03.pt",
+    "num_notes": 3356,
+    "num_matched": 3254,
+    "match_frac": 0.9696
+  },
+  {
+    "composer": "Mozart",
+    "title": "Piano_Sonatas_8-1",
+    "folder": "Mozart/Piano_Sonatas/8-1",
+    "performance": "Lo01.mid",
+    "path": "data_root/bhm/Mozart/Piano_Sonatas_8-1/Lo01.pt",
+    "num_notes": 3356,
+    "num_matched": 3254,
+    "match_frac": 0.9696
+  },
+  {
+    "composer": "Mozart",
+    "title": "Piano_Sonatas_8-1",
+    "folder": "Mozart/Piano_Sonatas/8-1",
+    "performance": "Rozanski02.mid",
+    "path": "data_root/bhm/Mozart/Piano_Sonatas_8-1/Rozanski02.pt",
+    "num_notes": 3356,
+    "num_matched": 3277,
+    "match_frac": 0.9765
+  }
+]
